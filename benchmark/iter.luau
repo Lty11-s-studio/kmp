@@ -1,4 +1,4 @@
-local kmp = require("../src")
+local kmp = require("@src")
 local text = string.rep("ab", 100000)
 local pattern = "ab"
 local t0 = os.clock()

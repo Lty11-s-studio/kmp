@@ -1,4 +1,4 @@
-local Prefix = require("./prefix")
+local Prefix = require("@src/core/prefix")
 local Search = {}
 
 function Search.all(t: {number}, p: {number}): {number}

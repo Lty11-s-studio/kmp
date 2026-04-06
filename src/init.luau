@@ -1,6 +1,6 @@
-local to_bytes = require("@self/utils/to_byte")
-local search = require("@self/core/search")
-local iter = require("@self/core/iterator")
+local to_bytes = require("@src/utils/to_byte")
+local search = require("@src/core/search")
+local iter = require("@src/core/iterator")
 
 local module = {}
 

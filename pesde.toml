@@ -7,12 +7,13 @@ license = "MIT"
 includes = [
   "pesde.toml",
   "README.md",
-  "license",
-  "src/*.luau",
+  "LICENSE",
+  "src/**/*.luau",
 ]
 
 [target]
-environment = "roblox"
+environment = "lune"
+lib = "src/init.luau"
 
 [indices]
 default = "https://github.com/pesde-pkg/index"

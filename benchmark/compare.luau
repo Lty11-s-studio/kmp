@@ -1,4 +1,4 @@
-local kmp = require("../src")
+local kmp = require("@src")
 function naive(text, pattern) : number?
     local n, m = #text, #pattern
     for i = 1, n - m + 1 do

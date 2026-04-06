@@ -1,4 +1,4 @@
-local kmp = require("../src")
+local kmp = require("@src")
 local text = "ababcabcabababd"
 local pattern = "ababd"
 local res = kmp.findAll(text, pattern)

@@ -1,4 +1,4 @@
-local Prefix = require("./prefix")
+local Prefix = require("@src/core/prefix")
 local Iter = {}
 
 function Iter.new(t: {number}, p: {number}) : () -> number?
